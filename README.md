@@ -1,9 +1,9 @@
-# Hi, I'm Ayush Jha
+### Hi, I'm Ayush Jha
 
 Computer Engineering student at IOE, Pulchowk Campus, Kathmandu.
 I build machine learning applications end to end, from the model to the API to the interface, often for problems and languages specific to Nepal.
 
-## Tech Stacks
+### Tech Stack
 
 **Languages:** Python, TypeScript
 
